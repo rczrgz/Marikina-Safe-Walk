@@ -1,0 +1,7 @@
+{
+  "name": "Marikina SafeWalk",
+  "description": "A safety-focused navigation aid for Marikina utilizing AI to analyze streetlight coverage, crime hotspots, and generate safer walking routes.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
